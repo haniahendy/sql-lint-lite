@@ -1,0 +1,7 @@
+27cbab278ab54b289b483b030400f80ab46e590e309836321c194442ee80b77d  ./README.md
+8d8595a5feaa9c0e4509a8e67096c8c6d64b847d61e3673cfe03557d67559481  ./src/sqllint/__init__.py
+ae624987e9fa63166cb89dde6177ea6f80440fdfa63f27544e99888953fc75fc  ./src/sqllint/cli.py
+f1e148c6359cef6ebf8471ab6784cc979b9e5f41b1d1ab16fa3a296ed0d9f27e  ./src/sqllint/linter.py
+afed62e4352b436dd418dc4b7389a3e0f5623ebea3c155dc24a6de416a86f765  ./src/sqllint/rules.py
+152108f544d4db79efe44e7831bf695a43289f8a8cacd5cadfa2c38226a25e1e  ./src/sqllint/tokenizer.py
+7fb51de95b19e7f45f2fff9e690b830f5714c6a7dceb67eef32a0eae6c65cd9f  ./tests/test_sqllint.py
